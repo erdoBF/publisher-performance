@@ -1,0 +1,15 @@
+{
+  "name": "publisher-performance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Guardrails and pipeline stubs for FOCUS / CHIP Store publisher performance automation",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "smoke": "npx --yes tsx src/pipeline/smoke.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "tsx": "^4.20.5"
+  }
+}
