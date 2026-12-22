@@ -1,0 +1,72 @@
+{
+  "$schema_comment": "Maschinenlesbarer Vertrag für den Publisher-Performance-Agenten. IDs nicht erraten — bei Drift gegen Airtable-Schema prüfen.",
+  "version": 1,
+  "timezone": "Europe/Berlin",
+  "schedule": {
+    "preferred": "Thursday 23:50",
+    "alternate": "Friday 00:00",
+    "week_definition": "ISO-8601 Monday-Sunday"
+  },
+  "data_start": "2026-11-28",
+  "airtable": {
+    "base_id": "appJ91djfsG30c5IZ",
+    "base_name": "CHIP Store",
+    "source_table": {
+      "table_id": "tblguLf8E6GnSwUnu",
+      "table_name": "Publisher-Kalender",
+      "access": "read_only_kpis"
+    }
+  },
+  "publisher_allowlist": [
+    {
+      "name": "FOCUS",
+      "choice_id": "selfxIVtYKdMqn497",
+      "channel": "teaser",
+      "reach_metric": "ad_impressions"
+    },
+    {
+      "name": "CHIP Store",
+      "choice_id": "selFQu0faMZA6v51f",
+      "channel": "newsletter",
+      "reach_metric": "newsletter_open_rate"
+    }
+  ],
+  "position_rules": [
+    {
+      "name": "Newsletter",
+      "choice_id": "selwV94PefpWRyHfu",
+      "maps_to_channel": "newsletter",
+      "preferred_publisher": "CHIP Store"
+    }
+  ],
+  "write_targets": {
+    "airtable_snapshots": {
+      "enabled": false,
+      "table_id": null,
+      "table_name": "Publisher-Performance-Snapshots",
+      "mode": "append_only",
+      "note": "Tabelle zuerst anlegen, dann table_id setzen und enabled=true."
+    },
+    "sharepoint_excel": {
+      "enabled": false,
+      "note": "Bewusst zurückgestellt — Snapshots in Airtable haben Vorrang."
+    }
+  },
+  "forbidden_source_writes": [
+    "fldOdwyRB2UXAKcWO",
+    "fldvx6oTyfNcINOC1",
+    "fldBDTS5cLaSYke1A",
+    "fldV2vT2RfCTKKRkH",
+    "fldTXJJoSczLZHfWI",
+    "fldu7w4VbQWdqWG2y",
+    "fldtaEfFh9QkGSFkx",
+    "fldW3WhaZ5vQn1huA",
+    "fldBSFYZANcajG747"
+  ],
+  "etkp_performance_thresholds_readonly": {
+    "source": "airtable_formula_fldW3WhaZ5vQn1huA",
+    "green_min": 1.2,
+    "yellow_min": 0.8,
+    "note": "Nur zur Dokumentation. Agent muss Formelwerte lesen, nicht neu berechnen."
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "table_id": "tblguLf8E6GnSwUnu",
+  "table_name": "Publisher-Kalender",
+  "fields": {
+    "werbemassnahme": {
+      "id": "fldXUoThL6ZVDMy6a",
+      "name": "Werbemaßnahme",
+      "role": "placement_title",
+      "read": true,
+      "write": false
+    },
+    "produkt": {
+      "id": "fldEY7S7GPmcp0MAp",
+      "name": "Produkt",
+      "role": "product_name",
+      "read": true,
+      "write": false,
+      "fallback": "derive_from_werbemassnahme"
+    },
+    "publisher": {
+      "id": "fldp1TJbLvHE0DGNC",
+      "name": "Publisher",
+      "type": "multipleSelects",
+      "role": "publisher_filter",
+      "read": true,
+      "write": false
+    },
+    "position": {
+      "id": "fldFr8sefVNpZkDro",
+      "name": "Position",
+      "type": "multipleSelects",
+      "role": "deal_position",
+      "read": true,
+      "write": false
+    },
+    "startdatum": {
+      "id": "fldTe32yVvvgD95py",
+      "name": "Startdatum",
+      "role": "week_and_range_key",
+      "read": true,
+      "write": false
+    },
+    "enddatum": {
+      "id": "fld4rfrUUua5KKqGy",
+      "name": "Enddatum",
+      "role": "optional_range_end",
+      "read": true,
+      "write": false
+    },
+    "ad_impressions": {
+      "id": "fldOdwyRB2UXAKcWO",
+      "name": "Ad Impression (über Zeitraum)",
+      "role": "reach_focus",
+      "display_label_by_channel": {
+        "teaser": "Ad-Impressions",
+        "newsletter": null
+      },
+      "read": true,
+      "write": false
+    },
+    "newsletter_open_rate": {
+      "id": "fldBSFYZANcajG747",
+      "name": "Öffnungsrate Newsletter",
+      "role": "reach_newsletter",
+      "display_label_by_channel": {
+        "teaser": null,
+        "newsletter": "Öffnungsrate"
+      },
+      "read": true,
+      "write": false
+    },
+    "sales": {
+      "id": "fldvx6oTyfNcINOC1",
+      "name": "Sales",
+      "role": "sales",
+      "read": true,
+      "write": false
+    },
+    "marge_pro_produkt": {
+      "id": "fldBDTS5cLaSYke1A",
+      "name": "Marge pro Produkt",
+      "role": "margin",
+      "read": true,
+      "write": false
+    },
+    "dauer_in_stunden": {
+      "id": "fldV2vT2RfCTKKRkH",
+      "name": "Dauer in Stunden",
+      "type": "duration",
+      "unit_note": "Airtable stores duration in seconds; formulas divide by 3600",
+      "role": "duration",
+      "read": true,
+      "write": false
+    },
+    "gewinn_db2": {
+      "id": "fldTXJJoSczLZHfWI",
+      "name": "Gewinn DB2",
+      "type": "formula",
+      "role": "db2",
+      "read": true,
+      "write": false
+    },
+    "db2_pro_stunde": {
+      "id": "fldu7w4VbQWdqWG2y",
+      "name": "DB2 Pro Stunde",
+      "type": "formula",
+      "role": "db2_per_hour",
+      "read": true,
+      "write": false
+    },
+    "etkp": {
+      "id": "fldtaEfFh9QkGSFkx",
+      "name": "eTKP",
+      "type": "formula",
+      "role": "etkp",
+      "read": true,
+      "write": false
+    },
+    "etkp_performance": {
+      "id": "fldW3WhaZ5vQn1huA",
+      "name": "eTKP-Performance",
+      "type": "formula",
+      "role": "etkp_performance",
+      "read": true,
+      "write": false
+    },
+    "status": {
+      "id": "fldMtxaRUrKJgzIBL",
+      "name": "Status",
+      "role": "workflow_status",
+      "read": true,
+      "write": false
+    }
+  },
+  "product_aliases": {
+    "Lenco Nacken-Lautsprecher": "Lenco Nackenlautsprecher",
+    "Nackenlautsprecher": "Lenco Nackenlautsprecher",
+    "Unold Raclette mit Dunstabzug": "Unold Raclette",
+    "Soundbar Comfort": "Soundbar",
+    "Ende der Seite Unold Raclette": "Unold Raclette"
+  },
+  "dashboard_metrics": {
+    "weekly": [
+      "product",
+      "publisher",
+      "position",
+      "etkp_or_open_rate",
+      "sales",
+      "db2",
+      "etkp_performance"
+    ],
+    "cumulative": [
+      "total_sales",
+      "total_db2",
+      "avg_etkp",
+      "top5_by_sales",
+      "sales_ranking"
+    ]
+  }
+}
