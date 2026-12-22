@@ -38,11 +38,16 @@ Der Lauf wertet die **gerade abgeschlossene** ISO-Kalenderwoche aus (Mo–So). F
 
 ### A — Woche
 
-Tabelle je Placement/Produkt:
+Tabelle je Placement/Produkt — **beide Kanäle in einer View**, Newsletter-Zeilen auch ohne KPI-Werte anzeigen:
 
-Produkt | Publisher | Position | Reach (Ad-Impressions oder Öffnungsrate) | eTKP | Sales | DB2 | Performance
+Produkt | Publisher | Kanal (Teaser/Newsletter) | Position | eTKP **oder** Öffnungsrate | Sales | DB2 | Performance
 
-Optional: Publisher-Filter (FOCUS / CHIP Store / beide).
+- FOCUS/Teaser: Spalte „eTKP / Öffnungsrate“ = eTKP  
+- CHIP Store/Newsletter: Spalte = Öffnungsrate (nie eTKP ohne Ad-Impressions)
+
+Zusätzlich: eigene Newsletter-Sektion (Öffnungsrate + Sales), damit der Kanal bei dünner Datenlage nicht unter FOCUS verschwindet.
+
+Optional: Filter Publisher (FOCUS / CHIP Store / beide).
 
 ### B — Gesamt seit 28.11.2026
 

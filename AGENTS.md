@@ -37,8 +37,11 @@ Nur Ziele aus `config/source-of-truth.json` → `write_targets`, und nur wenn:
 | --- | --- |
 | Publisher enthält `FOCUS` | Teaser-Kanal; Reichweite = Ad Impressions |
 | Publisher enthält `CHIP Store` | Newsletter-Kanal; Reichweite = Öffnungsrate |
-| Position enthält `Newsletter` (auch ohne expliziten CHIP-Store-Publisher) | dem CHIP-Store-Kanal zuordnen, sofern Publisher erlaubt / CHIP Store |
+| Position enthält `Newsletter` bei Publisher `CHIP Store` | Newsletter-Kanal; in Wochen- und Gesamtsicht **immer** listen (auch ohne Sales/Öffnungsrate) |
+| Publisher `CHIP` (ohne Store) | drop — nicht mit CHIP Store verwechseln |
 | Andere Publisher | drop |
+
+Newsletter-Zeilen dürfen in Dashboards nicht weggelassen werden, nur weil KPIs noch leer sind. Reach-Spalte für Newsletter heißt Öffnungsrate, nicht eTKP.
 
 ## Wochen- vs. Gesamtauswertung
 
